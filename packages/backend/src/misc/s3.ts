@@ -27,7 +27,7 @@ import type { NodeHttpHandlerOptions } from '@smithy/node-http-handler';
 import type * as http from 'node:http';
 import type * as https from 'node:https';
 
-export { DeleteObjectCommand } from '@aws-sdk/client-s3';
+export { DeleteObjectCommand, ListObjectsCommand } from '@aws-sdk/client-s3';
 
 export function createClient(meta: MiMeta, httpRequestService: HttpRequestService): S3Client {
 	const u = meta.objectStorageEndpoint

@@ -7,7 +7,7 @@ import { Injectable } from '@nestjs/common';
 import type { MiMeta } from '@/models/Meta.js';
 import { HttpRequestService } from '@/core/HttpRequestService.js';
 import { bindThis } from '@/decorators.js';
-import type { PutObjectCommandInput } from '@aws-sdk/client-s3';
+import type { ListObjectsCommandInput, PutObjectCommandInput } from '@aws-sdk/client-s3';
 
 export type S3UploadSource = Buffer | { path: string; size: number };
 
@@ -32,5 +32,11 @@ export class S3Service {
 			Bucket: meta.objectStorageBucket ?? undefined,
 			Key: key,
 		}));
+	}
+
+	@bindThis
+	public async list(meta: MiMeta, input: ListObjectsCommandInput) {
+		const { createClient, ListObjectsCommand } = await import('@/misc/s3.js');
+		return createClient(meta, this.httpRequestService).send(new ListObjectsCommand(input));
 	}
 }
