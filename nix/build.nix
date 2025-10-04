@@ -82,7 +82,7 @@ stdenv.mkDerivation (finalAttrs: {
     inherit pnpm;
     src = finalAttrs.src;
     fetcherVersion = 5;
-    hash = "";
+    hash = "sha256-faWsOMDSaQSSZQLE7Wq6eXCvWNTtU8tw4oCJta56s2s=";
   };
 
   SASS_EMBEDDED_BIN_PATH = "${dart-sass}/bin/sass";
