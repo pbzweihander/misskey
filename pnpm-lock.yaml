@@ -216,6 +216,9 @@ overrides:
   undici@^6: 6.29.1
   '@tabler/icons-webfont>sharp': '-'
 
+patchedDependencies:
+  sass-embedded: a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2
+
 importers:
 
   .:
@@ -283,7 +286,7 @@ importers:
         version: 26.6.12
       '@vitest/coverage-v8':
         specifier: 5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       mdast-util-to-string:
         specifier: 4.0.0
         version: 4.0.0
@@ -301,7 +304,7 @@ importers:
         version: 11.0.5
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
 
   packages-private/diagnostics-backend:
     dependencies:
@@ -329,7 +332,7 @@ importers:
         version: 4.23.16
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
 
   packages-private/diagnostics-frontend:
     dependencies:
@@ -351,7 +354,7 @@ importers:
         version: 4.23.16
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
 
   packages-private/diagnostics-shared:
     devDependencies:
@@ -360,7 +363,7 @@ importers:
         version: 26.6.12
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
 
   packages-private/docker-release:
     devDependencies:
@@ -688,7 +691,7 @@ importers:
         version: 8.76.0(@typescript/typescript6@6.0.2)(eslint@9.39.5(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.0.2)
       '@vitest/coverage-v8':
         specifier: 5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       aws-sdk-client-mock:
         specifier: 4.1.0
         version: 4.1.0
@@ -721,13 +724,13 @@ importers:
         version: 1.9.12
       vite:
         specifier: 8.4.4
-        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       vitest-mock-extended:
         specifier: 6.0.1
-        version: 6.0.1(@typescript/typescript6@6.0.2)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+        version: 6.0.1(@typescript/typescript6@6.0.2)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
     optionalDependencies:
       bufferutil:
         specifier: 4.2.0
@@ -806,7 +809,7 @@ importers:
         version: '@syuilo/aiscript@0.19.0'
       '@vitejs/plugin-vue':
         specifier: 6.1.1
-        version: 6.1.1(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))
+        version: 6.1.1(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))
       aiscript-vscode:
         specifier: github:aiscript-dev/aiscript-vscode#v0.1.16
         version: https://codeload.github.com/aiscript-dev/aiscript-vscode/tar.gz/1dc7f60cda78d030dadfc518a33c472202b2ef67
@@ -987,7 +990,7 @@ importers:
         version: 10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
       '@storybook/vue3-vite':
         specifier: 10.6.10
-        version: 10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))
+        version: 10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))
       '@tabler/icons-webfont':
         specifier: 3.35.0
         version: 3.35.0
@@ -1038,10 +1041,10 @@ importers:
         version: 8.76.0(eslint@9.39.5(supports-color@5.5.0))(supports-color@5.5.0)(typescript@6.0.3)(typescript@7.0.2)
       '@vitest/browser-playwright':
         specifier: 5.1.2
-        version: 5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+        version: 5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
       '@vitest/coverage-v8':
         specifier: 5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       '@vue/compiler-core':
         specifier: 3.5.47
         version: 3.5.47
@@ -1077,10 +1080,10 @@ importers:
         version: 11.0.13
       msw:
         specifier: 3.0.11
-        version: 3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       msw-storybook-addon:
         specifier: 3.0.4
-        version: 3.0.4(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))
+        version: 3.0.4(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))
       nodemon:
         specifier: 3.1.14
         version: 3.1.14
@@ -1107,7 +1110,7 @@ importers:
         version: 7.3.0(rolldown@1.5.1)(rollup@4.71.1)
       sass-embedded:
         specifier: 1.109.0
-        version: 1.109.0
+        version: 1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2)
       storybook:
         specifier: 10.6.10
         version: 10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0)
@@ -1122,16 +1125,16 @@ importers:
         version: 6.0.3
       vite:
         specifier: 8.4.4
-        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
       vite-plugin-glsl:
         specifier: 1.6.4
-        version: 1.6.4(@rollup/pluginutils@5.6.1(rollup@4.71.1))(esbuild@0.28.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 1.6.4(@rollup/pluginutils@5.6.1(rollup@4.71.1))(esbuild@0.28.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       vite-plugin-turbosnap:
         specifier: 1.0.3
         version: 1.0.3
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       vue-component-type-helpers:
         specifier: 3.4.2
         version: 3.4.2
@@ -1158,7 +1161,7 @@ importers:
         version: 1.5.1
       vite:
         specifier: 8.4.4
-        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
     devDependencies:
       '@types/estree':
         specifier: 1.0.11
@@ -1253,10 +1256,10 @@ importers:
         version: 8.76.0(eslint@9.39.5(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(typescript@7.0.2)
       '@vitejs/plugin-vue':
         specifier: 6.1.1
-        version: 6.1.1(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))
+        version: 6.1.1(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))
       '@vitest/coverage-v8':
         specifier: 5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       '@vue/runtime-core':
         specifier: 3.5.47
         version: 3.5.47
@@ -1274,7 +1277,7 @@ importers:
         version: 1.33.0
       sass-embedded:
         specifier: 1.109.0
-        version: 1.109.0
+        version: 1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2)
       tsx:
         specifier: 4.23.16
         version: 4.23.16
@@ -1283,7 +1286,7 @@ importers:
         version: 6.0.3
       vite:
         specifier: 8.4.4
-        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
       vue-component-type-helpers:
         specifier: 3.4.2
         version: 3.4.2
@@ -1468,7 +1471,7 @@ importers:
         version: 8.76.0(@typescript/typescript6@6.0.2)(eslint@9.39.5(supports-color@10.2.2))(supports-color@10.2.2)(typescript@7.0.2)
       '@vitest/coverage-v8':
         specifier: 5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
@@ -1483,10 +1486,10 @@ importers:
         version: 3.1.14
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       vitest-websocket-mock:
         specifier: 0.8.0
-        version: 0.8.0(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+        version: 0.8.0(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
 
   packages/misskey-js/generator:
     devDependencies:
@@ -10355,11 +10358,11 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@storybook/builder-vite@10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))':
+  '@storybook/builder-vite@10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))':
     dependencies:
       storybook: 10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0)
       ts-dedent: 2.3.0
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
 
   '@storybook/components@8.6.19(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))':
     dependencies:
@@ -10431,13 +10434,13 @@ snapshots:
     dependencies:
       storybook: 10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0)
 
-  '@storybook/vue3-vite@10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))':
+  '@storybook/vue3-vite@10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
-      '@storybook/builder-vite': 10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      '@storybook/builder-vite': 10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       '@storybook/vue3': 10.6.10(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0))(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
       magic-string: 1.5.1
       storybook: 10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0)
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
     optionalDependencies:
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -11063,19 +11066,19 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@vitejs/plugin-vue@6.1.1(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
       vue: 3.5.47(typescript@6.0.3)
 
-  '@vitest/browser-playwright@5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
+  '@vitest/browser-playwright@5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
     dependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       playwright: 1.66.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     transitivePeerDependencies:
       - '@vitest/browser'
       - '@vitest/coverage-v8'
@@ -11086,13 +11089,13 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/browser-playwright@5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
+  '@vitest/browser-playwright@5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
     dependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       playwright: 1.66.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     transitivePeerDependencies:
       - '@vitest/browser'
       - '@vitest/coverage-v8'
@@ -11103,13 +11106,13 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/browser-playwright@5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
+  '@vitest/browser-playwright@5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
     dependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       playwright: 1.66.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     transitivePeerDependencies:
       - '@vitest/browser'
       - '@vitest/coverage-v8'
@@ -11119,17 +11122,17 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
-      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.5.1
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       ws: 8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
@@ -11141,17 +11144,17 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
-      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.5.1
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       ws: 8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
@@ -11163,17 +11166,17 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
-      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.5.1
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       ws: 8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
@@ -11184,7 +11187,7 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/coverage-v8@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
+  '@vitest/coverage-v8@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/istanbul-lib-coverage': 2.2.0
@@ -11194,15 +11197,15 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     optionalDependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - '@vitest/ui'
       - msw
 
-  '@vitest/coverage-v8@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
+  '@vitest/coverage-v8@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/istanbul-lib-coverage': 2.2.0
@@ -11212,15 +11215,15 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     optionalDependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - '@vitest/ui'
       - msw
 
-  '@vitest/coverage-v8@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
+  '@vitest/coverage-v8@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/istanbul-lib-coverage': 2.2.0
@@ -11230,9 +11233,9 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     optionalDependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - '@vitest/ui'
@@ -11259,35 +11262,35 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 2.2.0
 
-  '@vitest/mocker@5.1.2(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))':
+  '@vitest/mocker@5.1.2(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.5.1
     optionalDependencies:
-      msw: 3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      msw: 3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
 
-  '@vitest/mocker@5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))':
+  '@vitest/mocker@5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.5.1
     optionalDependencies:
-      msw: 3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      msw: 3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
 
-  '@vitest/mocker@5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))':
+  '@vitest/mocker@5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.5.1
     optionalDependencies:
-      msw: 3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      msw: 3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
 
   '@vitest/pretty-format@2.0.5':
     dependencies:
@@ -11315,7 +11318,7 @@ snapshots:
 
   '@vitest/spy@5.1.2': {}
 
-  '@vitest/ui@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
+  '@vitest/ui@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
     dependencies:
       '@vitest/utils': 5.1.2
       fflate: 0.8.4
@@ -11323,7 +11326,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     transitivePeerDependencies:
       - '@vitest/browser'
       - '@vitest/browser-playwright'
@@ -11331,7 +11334,7 @@ snapshots:
       - msw
     optional: true
 
-  '@vitest/ui@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
+  '@vitest/ui@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
     dependencies:
       '@vitest/utils': 5.1.2
       fflate: 0.8.4
@@ -11339,7 +11342,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     transitivePeerDependencies:
       - '@vitest/browser'
       - '@vitest/browser-playwright'
@@ -11347,7 +11350,7 @@ snapshots:
       - msw
     optional: true
 
-  '@vitest/ui@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
+  '@vitest/ui@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)':
     dependencies:
       '@vitest/utils': 5.1.2
       fflate: 0.8.4
@@ -11355,7 +11358,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     transitivePeerDependencies:
       - '@vitest/browser'
       - '@vitest/browser-playwright'
@@ -14044,12 +14047,12 @@ snapshots:
     optionalDependencies:
       msgpackr-extract: 3.0.7
 
-  msw-storybook-addon@3.0.4(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0)):
+  msw-storybook-addon@3.0.4(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(storybook@10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0)):
     dependencies:
-      msw: 3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      msw: 3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       storybook: 10.6.10(@types/react@19.3.4)(bufferutil@4.2.0)(prettier@3.10.3)(react@19.3.1)(utf-8-validate@6.1.0)
 
-  msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)):
+  msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)):
     dependencies:
       '@inquirer/confirm': 6.4.2(@types/node@26.6.12)
       '@msw/url': 0.1.3
@@ -14065,13 +14068,13 @@ snapshots:
       yargs: 18.2.1
     optionalDependencies:
       typescript: '@typescript/typescript6@6.0.2'
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
     optional: true
 
-  msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)):
+  msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)):
     dependencies:
       '@inquirer/confirm': 6.4.2(@types/node@26.6.12)
       '@msw/url': 0.1.3
@@ -14087,13 +14090,13 @@ snapshots:
       yargs: 18.2.1
     optionalDependencies:
       typescript: 6.0.3
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
     optional: true
 
-  msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)):
+  msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)):
     dependencies:
       '@inquirer/confirm': 6.4.2(@types/node@26.6.12)
       '@msw/url': 0.1.3
@@ -14109,7 +14112,7 @@ snapshots:
       yargs: 18.2.1
     optionalDependencies:
       typescript: 6.0.3
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
@@ -15048,7 +15051,7 @@ snapshots:
   sass-embedded-win32-x64@1.109.0:
     optional: true
 
-  sass-embedded@1.109.0:
+  sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2):
     dependencies:
       '@bufbuild/protobuf': 2.17.0
       colorjs.io: 0.7.1
@@ -15824,16 +15827,16 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite-plugin-glsl@1.6.4(@rollup/pluginutils@5.6.1(rollup@4.71.1))(esbuild@0.28.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)):
+  vite-plugin-glsl@1.6.4(@rollup/pluginutils@5.6.1(rollup@4.71.1))(esbuild@0.28.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)):
     dependencies:
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
     optionalDependencies:
       '@rollup/pluginutils': 5.6.1(rollup@4.71.1)
       esbuild: 0.28.2
 
   vite-plugin-turbosnap@1.0.3: {}
 
-  vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16):
+  vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -15846,14 +15849,14 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
       sass: 1.109.0
-      sass-embedded: 1.109.0
+      sass-embedded: 1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2)
       tsx: 4.23.16
 
-  vitest-mock-extended@6.0.1(@typescript/typescript6@6.0.2)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2):
+  vitest-mock-extended@6.0.1(@typescript/typescript6@6.0.2)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2):
     dependencies:
       ts-essentials: 10.2.1(@typescript/typescript6@6.0.2)
       typescript: '@typescript/typescript6@6.0.2'
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     transitivePeerDependencies:
       - '@vitest/browser'
       - '@vitest/browser-playwright'
@@ -15861,10 +15864,10 @@ snapshots:
       - '@vitest/ui'
       - msw
 
-  vitest-websocket-mock@0.8.0(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2):
+  vitest-websocket-mock@0.8.0(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2):
     dependencies:
       mock-socket: 9.3.1
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
     transitivePeerDependencies:
       - '@vitest/browser'
       - '@vitest/browser-playwright'
@@ -15872,10 +15875,10 @@ snapshots:
       - '@vitest/ui'
       - msw
 
-  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)):
+  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -15886,23 +15889,23 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
       '@types/node': 26.6.12
-      '@vitest/browser-playwright': 5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
-      '@vitest/coverage-v8': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
-      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/browser-playwright': 5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/coverage-v8': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(@typescript/typescript6@6.0.2)(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0)
     transitivePeerDependencies:
       - '@vitest/browser'
       - msw
 
-  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)):
+  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -15913,23 +15916,23 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
       '@types/node': 26.6.12
-      '@vitest/browser-playwright': 5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
-      '@vitest/coverage-v8': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
-      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/browser-playwright': 5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/coverage-v8': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0)
     transitivePeerDependencies:
       - '@vitest/browser'
       - msw
 
-  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)):
+  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))
+      '@vitest/mocker': 5.1.2(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -15940,14 +15943,14 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)
+      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
       '@types/node': 26.6.12
-      '@vitest/browser-playwright': 5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
-      '@vitest/coverage-v8': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
-      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0)(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/browser-playwright': 5.1.2(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(bufferutil@4.2.0)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(playwright@1.66.0)(utf-8-validate@6.1.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16))(vitest@5.1.2)
+      '@vitest/coverage-v8': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/ui@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
+      '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(@vitest/coverage-v8@5.1.2)(msw@3.0.11(@types/node@26.6.12)(supports-color@5.5.0)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(sass-embedded@1.109.0(patch_hash=a9afb2227bc25866642eed06d3079625ad2a19dbd6a33438166e44f045165ab2))(sass@1.109.0)(tsx@4.23.16)))(vitest@5.1.2)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@6.1.0)
     transitivePeerDependencies:
       - '@vitest/browser'
